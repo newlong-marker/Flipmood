@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip-Mood Collection - Northeast India Traditional Wear</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcomeScreen" class="welcome-screen">
+        <div class="welcome-content">
+            <h1 class="calligraphy-title">Flip-Mood Collection</h1>
+            <p>Discover Authentic Northeast India Handcrafted Treasures</p>
+            <div class="welcome-animation">
+                <i class="fas fa-feather-alt"></i>
+                <i class="fas fa-leaf"></i>
+                <i class="fas fa-gem"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Website -->
+    <div id="mainSite" class="site-hidden">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="logo">
+                    <h2 class="calligraphy-logo">Flip-Mood</h2>
+                    <span>Collection</span>
+                </div>
+                <div class="header-actions">
+                    <div class="language-toggle">
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <button class="lang-btn" data-lang="hi">हिं</button>
+                    </div>
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search products, artisans...">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-heart" id="wishlist"></i>
+                        <i class="fas fa-shopping-cart" id="cart"></i>
+                        <a href="https://wa.me/917630808203" class="whatsapp-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Order
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Navigation -->
+            <nav class="category-nav">
+                <button class="cat-btn active" data-category="all">All</button>
+                <button class="cat-btn" data-category="women">Women</button>
+                <button class="cat-btn" data-category="men">Men</button>
+                <button class="cat-btn" data-category="kids">Kids</button>
+                <button class="cat-btn" data-category="handmade">Handmade</button>
+                <button class="cat-btn" data-category="festival">Festival</button>
+                <button class="cat-btn" data-category="tripura">Tripura</button>
+                <button class="cat-btn" data-category="mizoram">Mizoram</button>
+                <button class="cat-btn" data-category="assam">Assam</button>
+            </nav>
+        </header>
+
+        <!-- Hero Banner Slider -->
+        <section class="hero-slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1594717399790-40ce1d78fe71?w=1400&h=400&fit=crop" alt="Festival Collection">
+                <div class="slide-content">
+                    <h2>Winter Festival Collection</h2>
+                    <p>20% OFF on Limited Edition Artisan Pieces</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=1400&h=400&fit=crop" alt="Handmade Crafts">
+                <div class="slide-content">
+                    <h2>Meet Our Artisans</h2>
+                    <p>Authentic stories from Tripura & Mizoram</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1400&h=400&fit=crop" alt="Traditional Wear">
+                <div class="slide-content">
+                    <h2>New Arrivals</h2>
+                    <p>Fresh from Northeast Looms</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters -->
+        <section class="filters">
+            <div class="filter-group">
+                <select id="priceFilter">
+                    <option>Price: All</option>
+                    <option>₹500 - ₹1000</option>
+                    <option>₹1000 - ₹2000</option>
+                    <option>₹2000+</option>
+                </select>
+                <select id="stateFilter">
+                    <option>State: All</option>
+                    <option>Tripura</option>
+                    <option>Mizoram</option>
+                    <option>Assam</option>
+                    <option>Nagaland</option>
+                </select>
+            </div>
+            <div class="sort-options">
+                <button class="sort-btn active" data-sort="trending">Trending</button>
+                <button class="sort-btn" data-sort="bestselling">Best Selling</button>
+                <button class="sort-btn" data-sort="new">Newest</button>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <main class="products-grid" id="productsGrid">
+            <!-- 50 Products populated by JavaScript with real images -->
+        </main>
+
+        <!-- Artisan Stories -->
+        <section class="artisan-section">
+            <h2 class="section-title calligraphy-title">Meet Our Artisans</h2>
+            <div class="artisan-profiles">
+                <div class="artisan-card">
+                    <img src="https://images.unsplash.com/photo-1610892100985-0df5f8a86253?w=300&h=300&fit=crop&crop=face" alt="Lalita Devi">
+                    <div class="artisan-info">
+                        <h3>Lalita Devi</h3>
+                        <p><strong>Tripura</strong> • Rignai Weaver • 25+ Years</p>
+                        <p>"Each thread carries our tribal stories from Garia Puja festivals."</p>
+                    </div>
+                </div>
+                <div class="artisan-card">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&h=300&fit=crop&crop=face" alt="Rohen Singha">
+                    <div class="artisan-info">
+                        <h3>Taman Chakma</h3>
+                        <p><strong>Tripura</strong> • Puan Artisan • 18 Years</p>
+                        <p>"My patterns tell stories of Mizo hills and Chapchar Kut celebrations."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Flip-Mood Collection</h3>
+                    <p>Preserving Northeast India's rich textile heritage through authentic artisan craftsmanship.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <p>Men • Women • Kids • Handmade • Festival</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📱 WhatsApp Orders: +91 7630808203</p>
+                    <p>📍 Present by Newlong</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Flip-Mood Collection • COD • UPI • Free Shipping over ₹999</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="product-gallery">
+                <img id="modalMainImg" src="" alt="Product">
+                <div class="thumbnail-gallery" id="thumbnailGallery">
+                    <!-- Thumbnails populated dynamically -->
+                </div>
+            </div>
+            <div class="product-details">
+                <h2 id="modalProductName"></h2>
+                <div class="product-meta">
+                    <span id="modalArtisan" class="artisan-name"></span>
+                    <span id="modalState"></span>
+                </div>
+                <p id="modalDescription"></p>
+                <div class="product-price" id="modalPrice"></div>
+                <div class="product-actions">
+                    <button id="addToCartBtn">Add to Cart</button>
+                    <a id="whatsappOrderBtn" href="#" target="_blank" class="whatsapp-order">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
